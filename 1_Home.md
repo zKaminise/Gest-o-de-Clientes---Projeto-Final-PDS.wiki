@@ -25,6 +25,12 @@ Muitas empresas de pequeno porte ainda usam planilhas ou papéis para controlar 
 
 ---
 
+## Logo do Sistema (by Carol & Misao System)
+
+<img width="600" height="600" alt="CMSlogo1" src="https://github.com/user-attachments/assets/f758af8d-c0ef-4e50-800e-467ad6d5453b" />
+
+---
+
 ## 🖼️ Prints das Telas
 
 > ###  Login
