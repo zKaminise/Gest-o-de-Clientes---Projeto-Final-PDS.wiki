@@ -6,7 +6,7 @@
 |---------|--------|----------------|--------|
 | H0 – Setup Inicial | Sprint 1 | 26/07/2025 | ✅ Validado |
 | H1 – Login do Usuário | Sprint 1 | 29/07/2025 | ✅ Validado |
-| H2 – Cadastro de Cliente | Sprint 2 | 06/08/2025 | ✅ Validado |
+| H2 – Cadastro de Cliente | Sprint 1 | 04/08/2025 | ✅ Validado |
 | H3 – Listagem de Clientes | Sprint 2 | 08/08/2025 | ✅ Validado |
 | H4 – Detalhes do Cliente | Sprint 2 | 10/08/2025 | ✅ Validado |
 | H5 – Atualizar Cliente | Sprint 3 | 18/08/2025 | ✅ Validado |
